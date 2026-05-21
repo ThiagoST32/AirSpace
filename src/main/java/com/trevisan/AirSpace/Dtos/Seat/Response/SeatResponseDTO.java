@@ -1,6 +1,6 @@
-package com.trevisan.AirSpace.Dtos.Seat;
+package com.trevisan.AirSpace.Dtos.Seat.Response;
 
-import com.trevisan.AirSpace.Dtos.Flights.ResponseRegisterFlightDTO;
+import com.trevisan.AirSpace.Dtos.Flights.Response.ResponseRegisterFlightDTO;
 import com.trevisan.AirSpace.Models.Enums.SeatType;
 
 import java.math.BigDecimal;

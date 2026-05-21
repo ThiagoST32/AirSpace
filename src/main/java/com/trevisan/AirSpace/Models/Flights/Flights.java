@@ -4,6 +4,7 @@ import com.trevisan.AirSpace.Dtos.Flights.Request.RequestRegisterFlightDTO;
 import com.trevisan.AirSpace.Models.Enums.FlightClass;
 import com.trevisan.AirSpace.Models.Enums.FlightStatus;
 import com.trevisan.AirSpace.Models.Seat.Seat;
+import com.trevisan.AirSpace.Models.Travels.Travels;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -13,6 +14,7 @@ import lombok.NoArgsConstructor;
 import java.time.OffsetDateTime;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.UUID;
 
 @Data
 @AllArgsConstructor
@@ -34,10 +36,16 @@ public class Flights {
 
     private FlightStatus flightsStatus;
 
+    @Column(unique = true, nullable = false)
+    private UUID flightIdent = UUID.randomUUID();
+
     private boolean flightsAvailable;
 
     @OneToMany(mappedBy = "flight", fetch = FetchType.LAZY, cascade = CascadeType.ALL)
     private List<Seat> seat = new ArrayList<>();
+
+    @OneToMany(mappedBy = "flightsTravel", cascade = CascadeType.ALL,  fetch = FetchType.LAZY)
+    private List<Travels> travels = new ArrayList<>();
 
 //    private Plane planeId;
 

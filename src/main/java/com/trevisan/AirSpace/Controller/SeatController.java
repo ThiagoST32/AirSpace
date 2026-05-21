@@ -1,7 +1,7 @@
 package com.trevisan.AirSpace.Controller;
 
 import com.trevisan.AirSpace.Dtos.Seat.Request.SeatRegisterRequestDTO;
-import com.trevisan.AirSpace.Dtos.Seat.SeatResponseDTO;
+import com.trevisan.AirSpace.Dtos.Seat.Response.SeatResponseDTO;
 import com.trevisan.AirSpace.Services.SeatService.SeatService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;

@@ -1,8 +1,8 @@
 package com.trevisan.AirSpace.Services.SeatService;
 
-import com.trevisan.AirSpace.Dtos.Flights.ResponseRegisterFlightDTO;
+import com.trevisan.AirSpace.Dtos.Flights.Response.ResponseRegisterFlightDTO;
 import com.trevisan.AirSpace.Dtos.Seat.Request.SeatRegisterRequestDTO;
-import com.trevisan.AirSpace.Dtos.Seat.SeatResponseDTO;
+import com.trevisan.AirSpace.Dtos.Seat.Response.SeatResponseDTO;
 import com.trevisan.AirSpace.Models.Flights.Flights;
 import com.trevisan.AirSpace.Models.Seat.Seat;
 import com.trevisan.AirSpace.Repositories.FlightRepository.FlightRepository;
@@ -105,7 +105,8 @@ public class SeatService {
                 flights.getFlightNumber(),
                 flights.getFlightsClass(),
                 flights.getFlightsStatus(),
-                flights.isFlightsAvailable()
+                flights.isFlightsAvailable(),
+                null
         );
     }
 }

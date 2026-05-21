@@ -24,7 +24,7 @@ public class Travels {
     @JoinColumn(name = "airPort_id")
     private AirPort airPortTravel;
 
-    @ManyToOne(fetch = FetchType.LAZY, cascade = CascadeType.ALL)
+    @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "flightsTravel_id")
     private Flights flightsTravel;
 

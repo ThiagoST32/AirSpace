@@ -1,7 +1,7 @@
 package com.trevisan.AirSpace.Controller;
 
-import com.trevisan.AirSpace.Dtos.Flights.*;
 import com.trevisan.AirSpace.Dtos.Flights.Request.RequestRegisterFlightDTO;
+import com.trevisan.AirSpace.Dtos.Flights.Response.*;
 import com.trevisan.AirSpace.Services.FlightsService.FlightService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
